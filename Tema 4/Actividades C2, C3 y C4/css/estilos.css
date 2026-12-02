@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+header {
+    background-color: #eeeeee;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.tarjeta {
+    border: 1px solid #333;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.destacado {
+    background-color: #f2ff00;
+}
+
+.destacadoVerde {
+    background-color: rgb(149, 230, 149);
+}
+
+.btn-hamburguesa {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.menu {
+    display: none;
+    background-color: #eeeeee;
+    padding: 15px;
+}
+
+.menu.abierto {
+    display: block;
+}
+
+.menu a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: black;
+}
+
+details {
+    border: 1px solid #333;
+    padding: 10px;
+    margin-bottom: 10px; 
+}
+
+#preguntas {
+    margin-top: 10px;
+}
+
+summary {
+    cursor: pointer;
+    list-style: none;
+    color: blue;
+}
+
+summary:hover {
+    color: red;
+}
