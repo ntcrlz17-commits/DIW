@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad C6</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <form action="#" method="post">
+        <h1>Formulario</h1>
+        <div>
+            <label for="nombre">Introduce tu nombre: </label>
+            <input type="text" id="nombre" name="nombre" minlength="2" required>
+        </div>
+        
+        <div>
+            <label for="email">Introduce tu email: </label>
+            <input type="email" id="email" name="email" required>
+            <span id="error-email" class="error"></span>
+        </div>
+
+        <div>
+            <label for="mensaje">Introduce un mensaje:</label>
+            <input type="text" id="mensaje" name="mensaje" minlength="6" required>
+        </div>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

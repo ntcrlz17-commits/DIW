@@ -1,0 +1,23 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border: solid 1px black;
+  padding: 20px;
+}
+
+.error {
+    display: none;
+    color: red;
+    font-size: 0.9rem;
+}
+
+.error.visible {
+    display: inline;
+}
