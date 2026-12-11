@@ -10,6 +10,10 @@ body {
     font-size: 25px;
 }
 
+.cabecera p{
+    font-size: 150%;
+}
+
 .menu {
     background-color: #90DDF0;
     font-family: "Special Gothic Expanded One", sans-serif;
