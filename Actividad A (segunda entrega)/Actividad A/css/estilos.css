@@ -1,0 +1,44 @@
+body {
+    background-color: #F0EDEE;
+    font-family: "Special Gothic", sans-serif;
+}
+
+.cabecera {
+    background-color: #2C666E;
+    color: #F0EDEE;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 25px;
+}
+
+.menu {
+    background-color: #90DDF0;
+    font-family: "Special Gothic Expanded One", sans-serif;
+}
+
+.menu a {
+    color: #0A090C;
+    text-decoration: none;
+}
+
+.barraBusqueda button {
+    background-color: #0A090C;
+    color: #F0EDEE;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 12px;
+}
+
+article.entrada {
+    border-color: #90DDF0;
+    color: #07393C;
+    font-family: "Special Gothic", sans-serif;
+}
+
+.pie {
+    background-color: #0A090C;
+    font-family: "Special Gothic", sans-serif;
+}
+
+.pie a, .pie p {
+    color: #F0EDEE;
+    text-decoration: none;
+}

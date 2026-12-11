@@ -1,0 +1,72 @@
+.menu img {
+    height: 30px;
+}
+
+.cabecera {
+    position: relative;
+    overflow: hidden;
+}
+
+.cabecera img {
+    height: 70px; 
+    width: auto;
+    object-fit: contain;
+}
+
+.barraBusqueda input {
+    width: 100%;
+    padding: 7px 12px;
+    border: 1px solid #0A090C;
+    border-radius: 4px 0 0 4px;
+    font-size: 14px;
+}
+
+.barraBusqueda button {
+    padding: 6px 12px;
+    border: 1px solid #0A090C;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.barraBusqueda button:hover {
+    opacity: 0.85;
+}
+
+article.entrada {
+    border: solid 2px #90DDF0;
+    border-radius: 9px;
+    height: 90%;
+    text-align: center;
+    overflow: hidden; 
+}
+
+article.entrada img {
+    width: 90%;
+    height: 85%;
+    object-fit: cover;
+    border-radius: 6px;;
+}
+
+article.entrada video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+@keyframes aparecerTitulo {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cabecera p,
+.cabecera img {
+    animation: aparecerTitulo 1s ease-out;
+}
