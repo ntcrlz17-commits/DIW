@@ -1,0 +1,196 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    grid-template-areas:
+        "cabecera"
+        "menu"
+        "principal"
+        "pie";
+}
+
+.cabecera {
+    grid-area: cabecera;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    height: 120px;
+}
+
+.cabecera h1 {
+    margin: 0;
+}
+
+.btn-hamburguesa {
+    display: none;
+}
+
+.menu {
+    grid-area: menu;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 60px;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.menu ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.barraBusqueda {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.principal,
+.principal-una {
+    grid-area: principal;
+    display: grid;
+    gap: 15px;
+    margin-bottom: 20px;
+    padding: 0 20px;
+}
+
+.principal {
+    grid-template-columns: 1fr 2fr 1fr;
+}
+
+.principal-una {
+    grid-template-columns: 1fr;
+}
+
+.entrada {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.entrada:has(.formulario-contacto) {
+    align-self: start;
+}
+
+.entrada h2 {
+    margin-bottom: 5px;
+}
+
+.entrada > p {
+    margin-top: 0;
+}
+
+.entrada video {
+    width: 100%;
+    height: auto;
+}
+
+.grid-comics {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.ficha-comic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 12px;
+}
+
+#modal-comic {
+    max-width: 450px;
+    width: 90%;
+    padding: 25px;
+    margin: auto;
+}
+
+#modal-comic[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#modal-comic h2,
+#modal-autor,
+#modal-precio {
+    margin: 0;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+    width: 100%;
+    margin: 15px auto;
+    text-align: left;
+    padding: 15px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.mensaje-error {
+    display: none;
+}
+
+.mensaje-error.visible {
+    display: block;
+}
+
+.pie {
+    grid-area: pie;
+    width: 100%;
+    padding: 0.5%;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .btn-hamburguesa {
+        display: block;
+    }
+
+    nav.menu {
+        display: none;
+    }
+
+    nav.menu.abierto {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    nav.menu.abierto ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .principal,
+    .grid-comics {
+        grid-template-columns: 1fr;
+    }
+}

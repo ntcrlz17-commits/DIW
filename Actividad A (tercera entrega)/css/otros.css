@@ -1,0 +1,157 @@
+.cabecera img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+}
+
+@keyframes aparecerTitulo {
+    0% {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.cabecera h1,
+.cabecera img {
+    animation: aparecerTitulo 1s ease-out;
+}
+
+.menu img {
+    height: 30px;
+}
+
+.btn-hamburguesa {
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    margin: 10px 20px;
+    cursor: pointer;
+}
+
+.barraBusqueda input {
+    width: 100%;
+    padding: 7px 12px;
+    border-radius: 4px 0 0 4px;
+}
+
+.barraBusqueda button {
+    padding: 6px 12px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.barraBusqueda button:hover {
+    opacity: 0.85;
+}
+
+article.entrada {
+    border-radius: 10px;
+}
+
+.entrada a {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-top: auto;
+}
+
+.entrada img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-video video {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.ficha-comic {
+    border-radius: 8px;
+}
+
+.ficha-comic img {
+    width: 100%;
+    height: 360px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.btn-sinopsis,
+.btn-comprar {
+    margin-top: auto;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+.btn-sinopsis:hover,
+.btn-comprar:hover {
+    background-color: #07393C;
+}
+
+#modal-comic {
+    border-radius: 10px;
+}
+
+#cerrar-modal {
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+#cerrar-modal:hover {
+    opacity: 0.85;
+}
+
+#modal-comic.abierto {
+    animation: aparecerModal 0.25s ease-out;
+}
+
+@keyframes aparecerModal {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.formulario-contacto {
+    border-radius: 10px;
+}
+
+.campo-form input,
+.campo-form textarea {
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.btn-enviar {
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #07393C;
+}
+
+@media (max-width: 768px) {
+    .cabecera img {
+        height: 45px;
+    }
+}

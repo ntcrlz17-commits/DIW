@@ -1,0 +1,151 @@
+body {
+    background-color: #F0EDEE;
+    font-family: "Special Gothic", sans-serif;
+}
+
+.cabecera {
+    background-color: #2C666E;
+    color: #F0EDEE;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 25px;
+}
+
+.cabecera h1 {
+    font-size: 150%;
+}
+
+.menu {
+    background-color: #90DDF0;
+    font-family: "Special Gothic Expanded One", sans-serif;
+}
+
+.menu a {
+    color: #0A090C;
+    text-decoration: none;
+}
+
+.btn-hamburguesa {
+    background-color: #90DDF0;
+    color: #F0EDEE;
+    font-family: inherit;
+    font-size: 1.2rem;
+}
+
+.barraBusqueda input {
+    border: 1px solid #0A090C;
+    font-size: 14px;
+}
+
+.barraBusqueda button {
+    background-color: #0A090C;
+    color: #F0EDEE;
+    border: 1px solid #0A090C;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 12px;
+}
+
+article.entrada {
+    border: 2px solid #90DDF0;
+    color: #07393C;
+    text-align: center;
+}
+
+.ficha-comic {
+    border: 1px solid #90DDF0;
+}
+
+.ficha-comic h2 {
+    font-size: 1rem;
+    color: #07393C;
+}
+
+.precio {
+    font-weight: bold;
+    color: #0A090C;
+}
+
+.btn-sinopsis,
+.btn-comprar {
+    background-color: #2C666E;
+    color: #F0EDEE;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+    text-align: center;
+}
+
+
+#modal-comic {
+    background-color: #F0EDEE;
+    color: #07393C;
+    border: 2px solid #90DDF0;
+    font-family: "Special Gothic", sans-serif;
+}
+
+#modal-comic::backdrop {
+    background-color: rgba(10, 9, 12, 0.65);
+}
+
+#modal-comic h2 {
+    font-family: "Special Gothic Expanded One", sans-serif;
+    color: #0A090C;
+}
+
+#modal-autor {
+    color: #2C666E;
+    font-weight: bold;
+}
+
+#modal-precio {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #0A090C;
+}
+
+#cerrar-modal {
+    background-color: #0A090C;
+    color: #F0EDEE;
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 12px;
+}
+
+.formulario-contacto {
+    border: 1px solid #07393C;
+}
+
+.formulario-contacto label {
+    font-weight: bold;
+}
+
+.campo-form input,
+.campo-form textarea {
+    border: 1px solid #2C666E;
+    font-family: "Special Gothic", sans-serif;
+}
+
+.btn-enviar {
+    background-color: #2C666E;
+    color: #F0EDEE;
+    font-family: "Special Gothic Expanded One", sans-serif;
+}
+
+.mensaje-error {
+    color: #B00020;
+    font-size: 13px;
+}
+
+.pie {
+    background-color: #0A090C;
+}
+
+.pie a,
+.pie p {
+    color: #F0EDEE;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .cabecera h1 {
+        font-size: 85%;
+    }
+}

@@ -1,0 +1,52 @@
+{
+  "comics": [
+    {
+      "seccion": "recomendaciones",
+      "titulo": "Chainsaw Man Nº 01",
+      "autor": "Tatsuki Fujimoto · Norma Editorial",
+      "precio": "9,00 €",
+      "imagen": "https://covers.openlibrary.org/b/isbn/9781974709939-L.jpg",
+      "sinopsis": "Denji es un joven atrapado en la pobreza que trabaja como cazador de demonios junto a Pochita para saldar la deuda de su padre."
+    },
+    {
+      "seccion": "recomendaciones",
+      "titulo": "El Asombroso Spider-Man",
+      "autor": "Zeb Wells · Panini Cómics",
+      "precio": "14,50 €",
+      "imagen": "https://covers.openlibrary.org/b/isbn/9780785109006-L.jpg",
+      "sinopsis": "Peter Parker afronta una nueva etapa llena de enemigos clásicos y misterios por resolver en Nueva York."
+    },
+    {
+      "seccion": "recomendaciones",
+      "titulo": "El Hobbit",
+      "autor": "J.R.R. Tolkien · Minotauro",
+      "precio": "18,95 €",
+      "imagen": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+      "sinopsis": "Bilbo Bolsón lleva una vida tranquila en la Comarca hasta que el mago Gandalf y trece enanos lo arrastran a una aventura para recuperar un tesoro."
+    },
+    {
+      "seccion": "mas-vendidos",
+      "titulo": "Batman: Año Uno",
+      "autor": "Frank Miller · ECC Ediciones",
+      "precio": "19,95 €",
+      "imagen": "https://covers.openlibrary.org/b/isbn/9781401207526-L.jpg",
+      "sinopsis": "El origen definitivo del Caballero Oscuro y sus primeros pasos limpiando las calles de Gotham."
+    },
+    {
+      "seccion": "mas-vendidos",
+      "titulo": "Jujutsu Kaisen Nº 01",
+      "autor": "Gege Akutami · Norma Editorial",
+      "precio": "8,50 €",
+      "imagen": "https://covers.openlibrary.org/b/isbn/9781974710027-L.jpg",
+      "sinopsis": "Yuji Itadori ingiere un objeto maldito para salvar a sus amigos y entra en la escuela de hechicería."
+    },
+    {
+      "seccion": "mas-vendidos",
+      "titulo": "Harry Potter y la piedra filosofal",
+      "autor": "J.K. Rowling · Salamandra",
+      "precio": "16,00 €",
+      "imagen": "https://covers.openlibrary.org/b/isbn/9788478884452-L.jpg",
+      "sinopsis": "Al cumplir once años, Harry Potter descubre que es un mago y comienza su primer curso en el Colegio Hogwarts de Magia y Hechicería."
+    }
+  ]
+}
